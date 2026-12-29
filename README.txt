@@ -1,0 +1,1 @@
+Loci v2: free offline flashcards. Open index.html locally, or host this folder on HTTPS to enable service worker and installation where supported. Revision: 1, 3, 7, 15 days; next interval starts on completion. Data is local. Export backups. Rule-based note conversion only; no AI/API. SVG app icon support varies by browser. No server or paid services required.
